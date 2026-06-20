@@ -1,0 +1,48 @@
+.container { display: flex; flex-direction: column; gap: 24px; }
+.section { display: flex; flex-direction: column; gap: 12px; }
+.sectionTitle { font-size: 13px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.memberList, .resultList { display: flex; flex-direction: column; gap: 4px; }
+.memberRow, .resultRow {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px; border-radius: var(--radius-sm);
+  transition: background var(--transition);
+}
+.memberRow:hover, .resultRow:hover { background: var(--gray-50); }
+
+.avatar {
+  width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+  background: var(--brand-500); color: white; font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.memberInfo { flex: 1; overflow: hidden; }
+.memberName { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.memberEmail { display: block; font-size: 12px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.crown { color: #ca8a04; }
+.youTag { font-size: 10px; background: var(--brand-100); color: var(--brand-700); padding: 1px 6px; border-radius: 10px; font-weight: 600; }
+
+.roleBadge { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.removeBtn { background: none; border: none; color: var(--gray-400); padding: 4px; border-radius: 4px; }
+.removeBtn:hover { color: #ef4444; background: #fef2f2; }
+
+.searchWrap { position: relative; }
+.searchIcon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--gray-400); }
+.searchInput {
+  width: 100%; padding: 9px 12px 9px 32px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  font-size: 14px; outline: none;
+}
+.searchInput:focus { border-color: var(--brand-500); }
+
+.addBtn {
+  display: flex; align-items: center; gap: 5px;
+  background: var(--brand-600); color: white; border: none;
+  border-radius: var(--radius-sm); padding: 5px 12px;
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.addBtn:hover:not(:disabled) { background: var(--brand-700); }
+.addBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.error { font-size: 13px; color: #dc2626; }
+.hint { font-size: 13px; color: var(--text-muted); }
